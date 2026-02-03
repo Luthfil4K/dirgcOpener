@@ -1,0 +1,23 @@
+{
+  "name": "scraper-cli",
+  "version": "1.0.0",
+  "bin": "index.js",
+  "scripts": {
+    "build": "pkg . --targets node18-win-x64 --output dirgcOpener.exe"
+  },
+  "pkg": {
+    "assets": [
+      "node_modules/playwright/.local-browsers/**/*"
+    ]
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "playwright": "^1.57.0"
+  },
+  "devDependencies": {
+    "pkg": "^5.8.1"
+  }
+}
